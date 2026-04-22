@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Python Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="particles"></div>
+
+  <header class="hero">
+    <div class="hero-content glass">
+      <p class="tag">Student Portfolio</p>
+      <h1>Python Exercises Portfolio</h1>
+      <p class="subtitle">
+        A modern portfolio to showcase my coding exercises and interactive projects.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="profile-section glass">
+      <div class="profile-left">
+        <img
+          id="profileImage"
+          src="img/profile.jpg"
+          alt="Profile Photo"
+          class="profile-image"
+        />
+      </div>
+
+      <div class="profile-right">
+        <h2>My Profile</h2>
+
+        <div class="profile-display">
+          <p><span>Name:</span> <strong id="displayName">Manuel Chavarro</strong></p>
+          <p><span>Grade:</span> <strong id="displayGrade">12th</strong></p>
+        </div>
+
+        <div class="profile-form">
+          <label for="nameInput">Edit Name</label>
+          <input type="text" id="nameInput" placeholder="Enter your name" />
+
+          <label for="gradeInput">Edit Grade</label>
+          <input type="text" id="gradeInput" placeholder="Enter your grade" />
+
+          <label for="photoInput">Edit Photo URL</label>
+          <input type="text" id="photoInput" placeholder="Paste your image link" />
+
+          <button id="saveProfileBtn">Save Profile</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section">
+      <div class="section-title">
+        <h2>Featured Exercise</h2>
+        <p>Interactive coding card with live simulation and Python source code.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card glass">
+          <h3>Fibonacci Sequence Generator</h3>
+          <p>
+            Enter a number and generate the first terms of the Fibonacci sequence.
+          </p>
+          <button id="openFibonacciBtn">Try It Now</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="fibonacci-section glass" id="fibonacciSection">
+      <div class="fib-left">
+        <h2>Fibonacci Sequence Generator</h2>
+        <p class="fib-text">
+          Enter a number <strong>n</strong> to display the first <strong>n</strong> terms
+          of the Fibonacci sequence.
+        </p>
+
+        <label for="fibInput">Enter a number</label>
+        <input type="number" id="fibInput" min="1" placeholder="Example: 6" />
+
+        <button id="generateFibBtn">Generate Sequence</button>
+
+        <div class="result-box">
+          <h3>Result</h3>
+          <p id="fibResult">Your sequence will appear here.</p>
+        </div>
+      </div>
+
+      <div class="fib-right">
+        <h2>Python Source Code</h2>
+        <pre><code>def fibonacci(n):
+    sequence = []
+    a, b = 0, 1
+
+    for i in range(n):
+        sequence.append(a)
+        a, b = b, a + b
+
+    return sequence
+
+num = int(input("Enter a number: "))
+print(fibonacci(num))</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
